@@ -1,51 +1,51 @@
-saas.sin.fan:443#🇰🇷 韩国·Suwon-住宅-01$sstp://vpn:vpn@vpn105765100.opengw.net:1471
-www.mfyx.cn:443#🇰🇷 韩国·Seoul-住宅-02$sstp://vpn:vpn@vpn780884596.opengw.net:995
-cf.nyanya.moe:443#🇰🇷 韩国·Daejeon-住宅-03$sstp://vpn:vpn@vpn210599978.opengw.net:995
-cf.877774.xyz:443#🇰🇷 韩国·Seongnam-si-住宅-04$sstp://vpn:vpn@vpn198210011.opengw.net:995
-cdn.204910.best:443#🇰🇷 韩国·Ulsan-住宅-05$sstp://vpn:vpn@vpn495160327.opengw.net:1773
-cdn.ctn32.us.kg:443#🇰🇷 韩国·Gongju-住宅-06$sstp://vpn:vpn@vpn545221371.opengw.net:995
-p.etime.vip:443#🇰🇷 韩国·Jeonju-住宅-07$sstp://vpn:vpn@vpn636285774.opengw.net:1296
-cmcc.vvvv.ee:443#🇰🇷 韩国·Chilbo-住宅-08$sstp://vpn:vpn@vpn749088649.opengw.net:995
-cfsaas.080112.xyz:443#🇰🇷 韩国·Seoul-住宅-09$sstp://vpn:vpn@vpn652846425.opengw.net:1251
-cdn.aneko.ink:443#🇰🇷 韩国·Hanam-住宅-10$sstp://vpn:vpn@vpn649304756.opengw.net:995
-hk.cf.3666888.xyz:443#🇰🇷 韩国·Cheongju-si-住宅-11$sstp://vpn:vpn@vpn727736915.opengw.net:1703
-best.hzample.kdns.fr:443#🇰🇷 韩国·Seongnam-si-住宅-12$sstp://vpn:vpn@vpn669570732.opengw.net:1548
-ctsg.cfyx.aliyun.20237737.xyz:443#🇰🇷 韩国·Bucheon-si-住宅-13$sstp://vpn:vpn@vpn952825947.opengw.net:1419
-china-unicom.cname.cloudflare.468123.xyz:443#🇰🇷 韩国·Anseong-住宅-14$sstp://vpn:vpn@vpn343525271.opengw.net:1222
-saas.sin.fan:443#🇰🇷 韩国·Seoul-住宅-15$sstp://vpn:vpn@vpn854514241.opengw.net:995
-www.mfyx.cn:443#🇰🇷 韩国·Bucheon-si-住宅-16$sstp://vpn:vpn@vpn710136103.opengw.net:995
-cf.nyanya.moe:443#🇰🇷 韩国·Daejeon-住宅-17$sstp://vpn:vpn@vpn298333841.opengw.net:995
-cf.877774.xyz:443#🇰🇷 韩国·Seoul-住宅-18$sstp://vpn:vpn@vpn561067742.opengw.net:1363
-cdn.204910.best:443#🇰🇷 韩国·Busan-住宅-19$sstp://vpn:vpn@vpn742633329.opengw.net:995
-cdn.ctn32.us.kg:443#🇰🇷 韩国·Suwon-住宅-20$sstp://vpn:vpn@vpn137046670.opengw.net:1777
-p.etime.vip:443#🇯🇵 日本·Osaka-住宅-01$sstp://vpn:vpn@vpn590161672.opengw.net:1609
-cmcc.vvvv.ee:443#🇯🇵 日本·Shinjuku-住宅-02$sstp://vpn:vpn@vpn196555866.opengw.net:1764
-cfsaas.080112.xyz:443#🇯🇵 日本·Osaka-住宅-03$sstp://vpn:vpn@vpn629557345.opengw.net:1486
-cdn.aneko.ink:443#🇯🇵 日本·Shinjuku-住宅-04$sstp://vpn:vpn@vpn748367065.opengw.net:1642
-hk.cf.3666888.xyz:443#🇯🇵 日本·Sendagaya-住宅-05$sstp://vpn:vpn@vpn961954281.opengw.net:1890
-best.hzample.kdns.fr:443#🇯🇵 日本·Hatchobori-住宅-06$sstp://vpn:vpn@vpn706828378.opengw.net:1468
-ctsg.cfyx.aliyun.20237737.xyz:443#🇯🇵 日本·Tsumori-住宅-07$sstp://vpn:vpn@vpn432897542.opengw.net:1207
-china-unicom.cname.cloudflare.468123.xyz:443#🇯🇵 日本·Hirakata-住宅-08$sstp://vpn:vpn@vpn682310657.opengw.net:1389
-saas.sin.fan:443#🇯🇵 日本·Chiba-住宅-09$sstp://vpn:vpn@vpn890195596.opengw.net:1696
-www.mfyx.cn:443#🇯🇵 日本·Shinjuku-住宅-10$sstp://vpn:vpn@vpn401544461.opengw.net:1872
-cf.nyanya.moe:443#🇯🇵 日本·Sendagaya-住宅-11$sstp://vpn:vpn@vpn693017146.opengw.net:1545
-cf.877774.xyz:443#🇯🇵 日本·Osaka-住宅-12$sstp://vpn:vpn@vpn221534934.opengw.net:1251
-cdn.204910.best:443#🇯🇵 日本·Okubo-住宅-13$sstp://vpn:vpn@vpn108030929.opengw.net:1940
-cdn.ctn32.us.kg:443#🇯🇵 日本·Akasaka-住宅-14$sstp://vpn:vpn@vpn611290657.opengw.net:1555
-p.etime.vip:443#🇯🇵 日本·Shinjuku-住宅-15$sstp://vpn:vpn@vpn923521013.opengw.net:1735
-cmcc.vvvv.ee:443#🇯🇵 日本·Ichigaya-honmuracho-住宅-16$sstp://vpn:vpn@vpn644370758.opengw.net:1562
-cfsaas.080112.xyz:443#🇯🇵 日本·Shinjuku-住宅-17$sstp://vpn:vpn@vpn672979847.opengw.net:1359
-cdn.aneko.ink:443#🇯🇵 日本·Tokyo-住宅-18$sstp://vpn:vpn@vpn156555613.opengw.net:1386
-hk.cf.3666888.xyz:443#🇯🇵 日本·Abiko-住宅-19$sstp://vpn:vpn@vpn679218486.opengw.net:1293
-best.hzample.kdns.fr:443#🇯🇵 日本·Sakuradai-住宅-20$sstp://vpn:vpn@vpn213335463.opengw.net:1601
-ctsg.cfyx.aliyun.20237737.xyz:443#🇺🇸 美国·CA-Irvine-住宅-01$socks5://184.181.217.201:4145
-china-unicom.cname.cloudflare.468123.xyz:443#🇺🇸 美国·CA-San Diego-住宅-02$socks5://24.249.199.12:4145
-saas.sin.fan:443#🇺🇸 美国·CA-San Diego-住宅-03$sstp://vpn:vpn@vpn938138407.opengw.net:1813
-www.mfyx.cn:443#🇺🇸 美国·CA-La Quinta-住宅-04$sstp://vpn:vpn@vpn810828445.opengw.net:1841
-cf.nyanya.moe:443#🇺🇸 美国·Cumberland-住宅-05$socks5://72.195.34.41:4145
-cf.877774.xyz:443#🇺🇸 美国·Brookhaven-住宅-06$socks5://98.170.57.249:4145
-cdn.204910.best:443#🇺🇸 美国·Los Angeles-机房-01$socks5://142.54.226.214:4145
-cdn.ctn32.us.kg:443#🇺🇸 美国·CA-Hollywood-机房-02$socks5://199.102.107.145:4145
-p.etime.vip:443#🇺🇸 美国·Atlanta-机房-03$socks5://199.58.184.97:4145
-cmcc.vvvv.ee:443#🇦🇺 澳大利亚·Melbourne-住宅-01$sstp://vpn:vpn@vpn664218160.opengw.net:1895
-cfsaas.080112.xyz:443#🇹🇼 台湾·Hsinchu-住宅-01$sstp://vpn:vpn@vpn231753053.opengw.net:995
+saas.sin.fan:443#🇰🇷 韩国·Chungju-住宅-01$sstp://vpn:vpn@vpn895630926.opengw.net:1904
+www.mfyx.cn:443#🇰🇷 韩国·Busan-住宅-02$sstp://vpn:vpn@vpn428888787.opengw.net:995
+cf.nyanya.moe:443#🇰🇷 韩国·Eisen-住宅-03$sstp://vpn:vpn@vpn206750735.opengw.net:995
+cf.877774.xyz:443#🇰🇷 韩国·Iksan-住宅-04$sstp://vpn:vpn@vpn247592511.opengw.net:995
+cdn.204910.best:443#🇰🇷 韩国·Gwangju-住宅-05$sstp://vpn:vpn@vpn348580824.opengw.net:995
+cdn.ctn32.us.kg:443#🇰🇷 韩国·Seoul-住宅-06$sstp://vpn:vpn@vpn857950478.opengw.net:995
+p.etime.vip:443#🇰🇷 韩国·Daegu-住宅-07$sstp://vpn:vpn@vpn330281238.opengw.net:995
+cmcc.vvvv.ee:443#🇰🇷 韩国·Seongnam-si-住宅-08$sstp://vpn:vpn@vpn725821956.opengw.net:995
+cfsaas.080112.xyz:443#🇰🇷 韩国·Changwon-住宅-09$sstp://vpn:vpn@vpn822945679.opengw.net:1873
+cdn.aneko.ink:443#🇰🇷 韩国·Goyang-si-住宅-10$sstp://vpn:vpn@vpn293598259.opengw.net:995
+hk.cf.3666888.xyz:443#🇰🇷 韩国·Guri-si-住宅-11$sstp://vpn:vpn@vpn137183472.opengw.net:1730
+best.hzample.kdns.fr:443#🇰🇷 韩国·Kimhae-住宅-12$sstp://vpn:vpn@vpn899757190.opengw.net:1935
+ctsg.cfyx.aliyun.20237737.xyz:443#🇰🇷 韩国·Seoul-住宅-13$sstp://vpn:vpn@vpn677195097.opengw.net:1903
+china-unicom.cname.cloudflare.468123.xyz:443#🇰🇷 韩国·Seongnam-si-住宅-14$sstp://vpn:vpn@vpn259327943.opengw.net:1782
+saas.sin.fan:443#🇰🇷 韩国·Seoul-住宅-15$sstp://vpn:vpn@vpn154444582.opengw.net:995
+www.mfyx.cn:443#🇰🇷 韩国·Seongnam-si-住宅-16$sstp://vpn:vpn@vpn655966354.opengw.net:995
+cf.nyanya.moe:443#🇰🇷 韩国·Koch'ang-住宅-17$sstp://vpn:vpn@vpn459624604.opengw.net:995
+cf.877774.xyz:443#🇰🇷 韩国·Seongnam-si-住宅-18$sstp://vpn:vpn@vpn398540356.opengw.net:1482
+cdn.204910.best:443#🇰🇷 韩国·Ansan-si-住宅-19$sstp://vpn:vpn@vpn636134133.opengw.net:995
+cdn.ctn32.us.kg:443#🇰🇷 韩国·Namyangju-住宅-20$sstp://vpn:vpn@vpn562698180.opengw.net:995
+p.etime.vip:443#🇺🇸 美国·CA-Redlands-住宅-01$sstp://vpn:vpn@vpn445617380.opengw.net:1841
+cmcc.vvvv.ee:443#🇺🇸 美国·Los Angeles-机房-01$socks5://142.54.231.38:4145
+cfsaas.080112.xyz:443#🇺🇸 美国·Los Angeles-机房-02$socks5://192.252.220.89:4145
+cdn.aneko.ink:443#🇺🇸 美国·Los Angeles-机房-03$socks5://142.54.229.249:4145
+hk.cf.3666888.xyz:443#🇺🇸 美国·Los Angeles-机房-04$socks5://142.54.237.34:4145
+best.hzample.kdns.fr:443#🇺🇸 美国·Los Angeles-机房-05$socks5://162.253.68.97:4145
+ctsg.cfyx.aliyun.20237737.xyz:443#🇺🇸 美国·Los Angeles-机房-06$socks5://199.116.114.11:4145
+china-unicom.cname.cloudflare.468123.xyz:443#🇺🇸 美国·Los Angeles-机房-07$socks5://192.111.134.10:4145
+saas.sin.fan:443#🇺🇸 美国·Los Angeles-机房-08$socks5://104.37.135.145:4145
+www.mfyx.cn:443#🇺🇸 美国·Los Angeles-机房-09$socks5://142.54.235.9:4145
+cf.nyanya.moe:443#🇺🇸 美国·Los Angeles-机房-10$socks5://107.181.161.81:4145
+cf.877774.xyz:443#🇯🇵 日本·Kanuma-住宅-01$sstp://vpn:vpn@vpn341711718.opengw.net:1363
+cdn.204910.best:443#🇯🇵 日本·Kinshi-住宅-02$sstp://vpn:vpn@vpn138545915.opengw.net:1913
+cdn.ctn32.us.kg:443#🇯🇵 日本·Yokohama-住宅-03$sstp://vpn:vpn@vpn942380032.opengw.net:1347
+p.etime.vip:443#🇯🇵 日本·Sapporo-住宅-04$sstp://vpn:vpn@vpn982001769.opengw.net:1915
+cmcc.vvvv.ee:443#🇯🇵 日本·Kawaguchi-住宅-05$sstp://vpn:vpn@vpn342403714.opengw.net:1992
+cfsaas.080112.xyz:443#🇯🇵 日本·Ukima-住宅-06$sstp://vpn:vpn@vpn303866838.opengw.net:1542
+cdn.aneko.ink:443#🇯🇵 日本·Okubo-住宅-07$sstp://vpn:vpn@vpn108030929.opengw.net:1940
+hk.cf.3666888.xyz:443#🇯🇵 日本·Chita-住宅-08$sstp://vpn:vpn@vpn292269696.opengw.net:995
+best.hzample.kdns.fr:443#🇯🇵 日本·Tokyo-住宅-09$sstp://vpn:vpn@vpn258563631.opengw.net:1423
+ctsg.cfyx.aliyun.20237737.xyz:443#🇯🇵 日本·Hasune-住宅-10$sstp://vpn:vpn@vpn933716554.opengw.net:1954
+china-unicom.cname.cloudflare.468123.xyz:443#🇯🇵 日本·Tokai-住宅-11$sstp://vpn:vpn@vpn569445633.opengw.net:1374
+saas.sin.fan:443#🇯🇵 日本·Sakuradai-住宅-12$sstp://vpn:vpn@vpn566548255.opengw.net:1481
+www.mfyx.cn:443#🇯🇵 日本·Osaka-住宅-13$sstp://vpn:vpn@vpn894354171.opengw.net:1582
+cf.nyanya.moe:443#🇯🇵 日本·Toyonaka-住宅-14$sstp://vpn:vpn@vpn775308708.opengw.net:1479
+cf.877774.xyz:443#🇯🇵 日本·Nagasaki-住宅-15$sstp://vpn:vpn@vpn460276134.opengw.net:1234
+cdn.204910.best:443#🇯🇵 日本·Tokyo-住宅-16$sstp://vpn:vpn@vpn386797203.opengw.net:1352
+cdn.ctn32.us.kg:443#🇯🇵 日本·Tottori-shi-住宅-17$sstp://vpn:vpn@vpn271291179.opengw.net:1846
+p.etime.vip:443#🇯🇵 日本·Sendagaya-住宅-18$sstp://vpn:vpn@vpn300587205.opengw.net:1234
+cmcc.vvvv.ee:443#🇯🇵 日本·Tokyo-机房-01$sstp://vpn:vpn@opengw.opengw.net:443
+cfsaas.080112.xyz:443#🇨🇦 加拿大·Richmond-住宅-01$sstp://vpn:vpn@vpn421416087.opengw.net:995
